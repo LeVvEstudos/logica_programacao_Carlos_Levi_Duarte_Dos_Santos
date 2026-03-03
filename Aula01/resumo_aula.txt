@@ -1,0 +1,26 @@
+Conceitos Iniciais e Definições
+Hardware vs. Software: O hardware é a parte física (equipamento), enquanto o software é a parte lógica, composta pelos programas que atendem às necessidades do usuário.
+Lógica: É o estudo das leis do raciocínio e de como aplicá-las para demonstrar a verdade, consistindo em uma sequência de passos para atingir um objetivo.
+Algoritmo: É definido como uma sequência lógica de passos ou instruções finitas encadeadas que descrevem como resolver um problema.
+História: O conceito de algoritmo surgiu com Euclides (300 a.C.), mas foi documentado e reconhecido modernamente em 1936 por Alan Turing, com a criação da Máquina de Turing.
+Princípios Básicos da Lógica de Programação
+Para desenvolver um algoritmo, utilizam-se os seguintes princípios:
+Sequência: Ordem lógica de passos.
+Seleção (Decisão): Execução de ações baseadas em condições específicas.
+Repetição (Iteração): Executar um conjunto de instruções repetidamente.
+Modularização: Dividir um problema complexo em partes menores e mais fáceis de gerenciar.
+Abstração: Focar apenas nos aspectos relevantes para a solução, ignorando detalhes desnecessários.
+Reutilização de Código: Prática de escrever código que possa ser reaproveitado em diferentes partes do programa.
+Fases e Representação de um Algoritmo
+Um algoritmo é composto por três fases fundamentais:
+Entrada: Dados que serão processados.
+Processamento: Procedimentos de manipulação das informações.
+Saída: Resultado esperado gerado pelo processamento.
+Os algoritmos podem ser representados de três formas principais: descrição narrativa (texto em português), fluxograma (representação gráfica com formas geométricas) ou pseudocódigo (uma linguagem intermediária entre a fala humana e a programação).
+O Papel da Inteligência Artificial (IA)
+A IA está transformando o programador de um implementador de código em um orquestrador de tecnologia. Ela automatiza tarefas rotineiras, permitindo que o profissional foque em problemas complexos, decisões estratégicas e planejamento arquitetural.
+
+O que é o git e para quer vamos usar na disciplina?
+
+Git é um sistema de controle de versão que permite registrar e gerenciar alterações no código ao longo do tempo.
+Na disciplina de Lógica de Programação, ele será utilizado para organizar os exercícios, acompanhar a evolução do aprendizado, evitar perda de arquivos e introduzir boas práticas de desenvolvimento desde o início do curso.
